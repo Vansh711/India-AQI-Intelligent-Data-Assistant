@@ -1,6 +1,6 @@
 # India AQI Intelligent Data Assistant
 
-A natural-language data analysis assistant built as part of the NeuralCity Applied GenAI Intern Screening Assignment.
+A natural-language data analysis assistant built as part of  Applied GenAI Intern Screening Assignment.
 
 ## Overview
 
